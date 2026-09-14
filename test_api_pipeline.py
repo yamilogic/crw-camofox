@@ -7,6 +7,8 @@ import time
 import requests
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
+import utils.transport
+import utils.session
 BASE = "http://localhost:3000"
 PASS_COUNT = 0
 FAIL_COUNT = 0
