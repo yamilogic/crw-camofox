@@ -10,8 +10,12 @@ node_modules/
 package-lock.json
 docker-compose.override.yml
 config.local.toml
-.env
 
 # Service-account / API-key files (never commit)
 bench/secrets/
 *-service-account*.json
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+config.bat
